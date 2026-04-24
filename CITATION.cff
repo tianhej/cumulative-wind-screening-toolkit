@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Cumulative Wind Screening Toolkit"
+message: "If you use this toolkit, please cite the accompanying manuscript."
+authors:
+  - family-names: Jiang
+    given-names: Tianhe
+type: software
+version: 0.1.0
+date-released: 2026-04-22
+repository-code: "https://github.com/tianhej/cumulative-wind-screening-toolkit"
+abstract: "Reusable screening-grid workflow and derived summaries for record-conditioned cumulative wind screening."

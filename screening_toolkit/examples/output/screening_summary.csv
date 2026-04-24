@@ -1,0 +1,5 @@
+metric,value
+occupied_grids,5.0
+total_wind_features,5.0
+grids_with_crossborder_hidden_context,3.0
+median_neighbor_wind_count,3.0

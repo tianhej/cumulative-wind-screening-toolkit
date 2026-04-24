@@ -1,0 +1,6 @@
+facility_id,lon,lat,country,first_observed_year,first_observed_quarter
+EX001,8.70,54.90,Germany,2020,2
+EX002,8.92,55.08,Denmark,2021,3
+EX003,8.40,54.75,Germany,2019,4
+EX004,9.12,55.20,Denmark,2022,1
+EX005,8.55,54.95,Germany,2023,2

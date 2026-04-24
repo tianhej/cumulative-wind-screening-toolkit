@@ -1,0 +1,6 @@
+grid_id,wind_count,grid_country,first_observed_year,first_observed_quarter,unbounded_neighbor_wind_count,bounded_neighbor_wind_count,crossborder_hidden_neighbor_wind_count,crossborder_hidden_share,center_lon,center_lat,boundary_screening_prompt
+G59_636,1,Germany,2019.0,4.0,3,3,0,0.0,8.37864661183326,54.78533147510114,Use as mapped background unless local pathways require review.
+G60_638,1,Germany,2023.0,2.0,4,3,1,0.25,8.546181372703913,54.984268912252176,Check whether neighboring build-out affects study-area framing.
+G61_637,1,Germany,2020.0,2.0,4,3,1,0.25,8.673818641258443,54.884755272729414,Check whether neighboring build-out affects study-area framing.
+G63_639,1,Denmark,2021.0,3.0,3,2,1,0.3333333333333333,8.98411255480231,55.08387287275139,Check whether neighboring build-out affects study-area framing.
+G64_640,1,Denmark,2022.0,1.0,2,2,0,0.0,9.140062054846656,55.18356763726209,Use as mapped background unless local pathways require review.

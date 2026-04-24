@@ -1,0 +1,32 @@
+{
+  "window": "DE-DK 30-km border corridor",
+  "grid_count_in_corridor": 135,
+  "occupied_grids_any_layer": 133,
+  "official_facilities_de_corridor": 939,
+  "official_facilities_dk_corridor": 312,
+  "official_facilities_integrated_corridor": 1251,
+  "grw_facilities_corridor": 1102,
+  "boundary_gap_grids": 131,
+  "boundary_gap_share_of_occupied": 0.9849624060150376,
+  "boundary_gap_median_increment_positive": 78.0,
+  "boundary_gap_max_increment": 345,
+  "ai_grw_exceeds_integrated_grids": 3,
+  "ai_grw_below_integrated_grids": 129,
+  "ai_grw_equals_integrated_grids": 1,
+  "ai_median_increment_positive": 1.0,
+  "ai_median_increment_negative": -30.0,
+  "facility_overlap": {
+    "matched": 1036,
+    "official_only": 215,
+    "grw_only": 66,
+    "median_match_distance_m": 4.68798200874574,
+    "median_match_probability": 0.9249999999999999,
+    "high_confidence_matches": 1035,
+    "uncertain_candidate_pairs": 12,
+    "candidate_pairs": 10217
+  },
+  "germany_status_counts_after_prefilter": {
+    "In Betrieb": 939
+  },
+  "linkage_method": "gaussian-mixture distance posterior with timing support and greedy one-to-one assignment"
+}

@@ -1,0 +1,77 @@
+{
+  "analysis_radius_km": 30,
+  "occupied_grids_analyzed": 32111,
+  "blindspot_grids": 709,
+  "blindspot_share_of_occupied_grids": 0.022079661175298186,
+  "fully_hidden_grids": 0,
+  "fully_hidden_share_of_blindspot_grids": 0.0,
+  "median_hidden_share_among_blindspots": 0.17674418604651163,
+  "p90_hidden_share_among_blindspots": 0.6957974327413403,
+  "top_country_pairs_by_blindspot_grids": {
+    "Denmark | Germany": 88,
+    "Germany | Netherlands": 87,
+    "Czechia | Germany": 61,
+    "Belgium | Netherlands": 50,
+    "China | Taiwan": 39,
+    "Belgium | Germany": 35,
+    "Portugal | Spain": 33,
+    "Germany | Poland": 33,
+    "Ireland | United Kingdom": 33,
+    "France | Germany": 27,
+    "Germany | Luxembourg": 26,
+    "México | United States": 21,
+    "Belgium | France": 21,
+    "China | Russia": 18,
+    "China | Mongolia": 17
+  },
+  "top_country_pairs_by_fully_hidden_grids": {},
+  "regional_windows": {
+    "north_sea": {
+      "bbox": [
+        3.0,
+        51.0,
+        13.5,
+        58.8
+      ],
+      "occupied_grids": 2173,
+      "blindspot_grids": 227,
+      "fully_hidden_grids": 0,
+      "median_hidden_share": 0.13114754098360656,
+      "top_pairs": {
+        "Denmark | Germany": 88,
+        "Germany | Netherlands": 83,
+        "Belgium | Netherlands": 50,
+        "Belgium | Germany": 4,
+        "Denmark | Sweden": 2
+      }
+    },
+    "iberia": {
+      "bbox": [
+        -9.8,
+        36.5,
+        -5.2,
+        43.9
+      ],
+      "occupied_grids": 366,
+      "blindspot_grids": 33,
+      "fully_hidden_grids": 0,
+      "median_hidden_share": 0.2651162790697674,
+      "top_pairs": {
+        "Portugal | Spain": 33
+      }
+    },
+    "us_mexico": {
+      "bbox": [
+        -108.5,
+        25.0,
+        -96.0,
+        33.0
+      ],
+      "occupied_grids": 646,
+      "blindspot_grids": 0,
+      "fully_hidden_grids": 0,
+      "median_hidden_share": 0.0,
+      "top_pairs": {}
+    }
+  }
+}

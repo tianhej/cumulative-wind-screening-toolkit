@@ -1,0 +1,5 @@
+map_class,evidence_pattern,n_share,reading_prompt
+Routine context,"No retained high exposure; no above-threshold neighboring context.",12.8k | 82.2%,Use as mapped background; local pathways may still require review.
+Thresholded / lower exposure,"Above-threshold neighboring context; lower retained exposure.",1.1k | 7.0%,Check whether neighboring build-out affects study-area framing.
+High / unthresholded,"Retained high exposure; no estimated neighboring-density threshold.",1.3k | 8.3%,Check topic-specific exposure and receptor baseline.
+High + thresholded,"Retained high exposure; above-threshold neighboring context.",382 | 2.4%,Check cumulative baseline, project lists, and cross-border referral.

@@ -1,0 +1,14 @@
+result_family,setting,metric,value,note
+Boundary truncation,Global,affected_surface_km2,70900,Occupied wind-screening surface with cross-border neighboring wind omitted under bounded view.
+Boundary truncation,Global,affected_grids,709,Each occupied 10-km grid represents about 100 km2.
+Boundary truncation,North Sea regional window,affected_grids,227,10.4 percent of occupied grids in the regional window.
+Boundary truncation,North Sea regional window,affected_surface_km2,22700,North Sea regional concentration.
+Boundary truncation,Iberia regional window,affected_grids,33,9.0 percent of occupied grids in the regional window.
+DE-DK corridor,Integrated official benchmark,active_official_turbines,1251,Germany plus Denmark active units after harmonization.
+DE-DK corridor,Germany-only official view,active_official_turbines,939,Bounded one-country official view.
+DE-DK corridor,Integrated view increment,added_danish_turbines,312,Danish units added by integrated official view.
+DE-DK corridor,Occupied corridor grids with density increase,grids,131,Out of 133 occupied corridor grids.
+Sparse public record,Western India,low_information_share_percent,91.6,GRW-occupied grids not visible as occupied under GEM view.
+Sparse public record,Texas Panhandle,low_information_share_percent,64.2,GRW-occupied grids not visible as occupied under GEM view.
+Timeliness,North Germany,median_registry_lag_days,7,Commissioning-to-registry entry lag for modern-period units.
+Timeliness,North Germany,p90_registry_lag_days,109.4,Long-tail registry lag.

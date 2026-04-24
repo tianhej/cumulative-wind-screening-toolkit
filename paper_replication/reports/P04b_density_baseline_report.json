@@ -1,0 +1,73 @@
+{
+  "date": "2026-04-01",
+  "treatment_n": 15609,
+  "any_high_n": 2190,
+  "spearman": {
+    "n_facilities": {
+      "noise_max_dba": 0.025802719419403344,
+      "collision_index": 0.05452556878346587,
+      "n_high_dims": 0.22177489686746288
+    },
+    "total_mw": {
+      "noise_max_dba": 0.4396846010478918,
+      "collision_index": 0.47710355147140776,
+      "n_high_dims": 0.3594103855590468
+    },
+    "n_wind": {
+      "noise_max_dba": 0.9488141966316207,
+      "collision_index": 0.9811516689853417,
+      "n_high_dims": 0.60926303191784
+    },
+    "neighbor_n_facilities": {
+      "noise_max_dba": -0.01672358024091547,
+      "collision_index": -0.0418289628296244,
+      "n_high_dims": 0.001733240664548742
+    },
+    "neighbor_total_mw": {
+      "noise_max_dba": 0.36889040222681696,
+      "collision_index": 0.3738980656774012,
+      "n_high_dims": 0.28839906136795895
+    }
+  },
+  "any_high_overlap": {
+    "n_facilities": {
+      "selected": 4152,
+      "overlap": 1112,
+      "precision": 0.268,
+      "recall": 0.508,
+      "jaccard": 0.213
+    },
+    "total_mw": {
+      "selected": 2190,
+      "overlap": 863,
+      "precision": 0.394,
+      "recall": 0.394,
+      "jaccard": 0.245
+    },
+    "n_wind": {
+      "selected": 5701,
+      "overlap": 2189,
+      "precision": 0.384,
+      "recall": 1.0,
+      "jaccard": 0.384
+    },
+    "neighbor_n_facilities": {
+      "selected": 2190,
+      "overlap": 206,
+      "precision": 0.094,
+      "recall": 0.094,
+      "jaccard": 0.049
+    },
+    "neighbor_total_mw": {
+      "selected": 2191,
+      "overlap": 779,
+      "precision": 0.356,
+      "recall": 0.356,
+      "jaccard": 0.216
+    }
+  },
+  "interpretation": {
+    "bottom_line": "Footprint layers are not equivalent to all simple density baselines, but they remain strongly entangled with wind deployment intensity and do not yet justify a strong superiority claim.",
+    "recommended_manuscript_position": "physically interpretable screening enrichment over a deployment base"
+  }
+}

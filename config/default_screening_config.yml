@@ -1,0 +1,14 @@
+# Default screening geometry used in the manuscript.
+grid_cell_km: 10
+neighbor_radius_km: 30
+projection: ESRI:54009
+
+# Generic input-field defaults used by scripts/build_screening_layers.py.
+lon_column: lon
+lat_column: lat
+country_column: country
+year_column: first_observed_year
+quarter_column: first_observed_quarter
+
+# Boundary triage used by the generic practitioner workflow.
+hidden_share_high_threshold: 0.50
